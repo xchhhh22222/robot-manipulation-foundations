@@ -34,3 +34,8 @@ Day 1已练习，[原始六次申论答复](https://github.com/xchhhh22222/publi
 ## 六、阶段A Day 2实际进度（2026-11-27）
 
 [原答](https://github.com/xchhhh22222/public-exam-knowledge/blob/main/records/sessions/2026-11-27_BFS_REASONING_ESSAY_DAY2.md)。智慧养老首稿三类均涉及但跳过单独拆题，线下预约与走访经教师明确指出后补正，完整修订117字符符合120字；不能记无提示自查。后续追问混淆作答类别与不足细节，短练中漏原因、混淆评价与提出措施、一次回答旧材料。解释仅拆题无需材料后，识别企业成绩/不足结构；新材料中把开展工作当成绩、不合格率下降当不足、漏效率提高20%，两项真实不足正确。A_DAY2_PRACTICED / GUIDED_CORRECTION / ACTION_OUTCOME_CLASSIFICATION_GAP / INDEPENDENT_FULL_PASS_NOT_MET。连续独立达标材料0，仍A阶段。下次11/30 A Day 3先做工作、成效、问题、原因、措施五类短材料信息分类（区分已有措施与拟提出建议、指标变化含义），再训练任务动词＋对象，按槽匹配证据、短答、自查；不提升写作难度，不增加时长，不自动升级B。
+
+
+## 七、阶段A Day 3实际进度（2026-11-30）
+
+[原答](https://github.com/xchhhh22222/public-exam-knowledge/blob/main/records/sessions/2026-11-30_BFS_DATA_ESSAY_DAY3.md)。同一社区办事材料逐句分类6题5对1错：把增设窗口及培训误归为尚未实施，后续实际成效、残余问题、未来计划选项正确。工作与措施本非绝对互斥，本次以实施状态区分。独立拆出已采取措施、实际成效、仍存问题三槽；首提取漏组织业务培训，其余归类正确；教师告知漏项并重展示原证据句（具体引导）后补全。完整初稿去加粗89字符含标点空格（去空白85、纯汉字78），按课堂字符口径超80；给标题及压缩提示后修订63字符（去空白59、纯汉字56），内容全、未混未来措施，但有语病且未显式三个标题。A_DAY3_PRACTICED / TASK_SLOTS_CORRECT / EVIDENCE_OMISSION_GUIDED_CORRECTION / LENGTH_PASS_AFTER_REVISION / INDEPENDENT_FULL_PASS_NOT_MET。连续不同新材料独立达标0（本材料已逐句预教，不能计独立）。12/01 Day 4换短材料，不逐句预教，不提前给具体要点，让学生先独立拆槽、提取、短答、主动自查后反馈；必要时最小提示、明确提示层级。不加时，不按日期自动进入B。
