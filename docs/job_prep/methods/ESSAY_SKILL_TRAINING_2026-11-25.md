@@ -39,3 +39,8 @@ Day 1已练习，[原始六次申论答复](https://github.com/xchhhh22222/publi
 ## 七、阶段A Day 3实际进度（2026-11-30）
 
 [原答](https://github.com/xchhhh22222/public-exam-knowledge/blob/main/records/sessions/2026-11-30_BFS_DATA_ESSAY_DAY3.md)。同一社区办事材料逐句分类6题5对1错：把增设窗口及培训误归为尚未实施，后续实际成效、残余问题、未来计划选项正确。工作与措施本非绝对互斥，本次以实施状态区分。独立拆出已采取措施、实际成效、仍存问题三槽；首提取漏组织业务培训，其余归类正确；教师告知漏项并重展示原证据句（具体引导）后补全。完整初稿去加粗89字符含标点空格（去空白85、纯汉字78），按课堂字符口径超80；给标题及压缩提示后修订63字符（去空白59、纯汉字56），内容全、未混未来措施，但有语病且未显式三个标题。A_DAY3_PRACTICED / TASK_SLOTS_CORRECT / EVIDENCE_OMISSION_GUIDED_CORRECTION / LENGTH_PASS_AFTER_REVISION / INDEPENDENT_FULL_PASS_NOT_MET。连续不同新材料独立达标0（本材料已逐句预教，不能计独立）。12/01 Day 4换短材料，不逐句预教，不提前给具体要点，让学生先独立拆槽、提取、短答、主动自查后反馈；必要时最小提示、明确提示层级。不加时，不按日期自动进入B。
+
+
+## 八、阶段A Day 4实际进度（2026-12-01）
+
+[原答](https://github.com/xchhhh22222/public-exam-knowledge/blob/main/records/sessions/2026-12-01_BFS_JUDGMENT_ESSAY_DAY4_COMMON.md)。不同新自拟农产品检测中心材料，不预先逐句讲解。独立拆出已开展工作、实际成效、尚未解决问题三槽；首次提取两项工作、两项成效（含48→24小时）、一残余问题均正确，却额外把过去仅工作日受理归为现存问题，把未来拟设收样点归为已开展工作。教师指出两类各多一项、提示过去/未来的时间状态，未直接点名具体答案；学生修订删除两项，75字符符合100限制，但漏48→24小时数字、重复措辞。经明确补数字、去重复、三个标题提示后修订85字符（含标点空格，去空白82、纯汉字76），字数达标、事实完整，无两项错归，仍重复语病/错字且未显式三标题。A_DAY4_PRACTICED / TASK_SLOTS_CORRECT / TEMPORAL_SCOPE_ERROR / GUIDED_CORRECTION / QUANTITATIVE_DETAIL_RESTORED_AFTER_PROMPT / LENGTH_PASS / STRUCTURE_AND_WORDING_PARTIAL / INDEPENDENT_FULL_PASS_NOT_MET。连续不同材料独立达标0，仍A。12/02 Day 5不同短材料，先独立拆槽、依据题干时间限定筛选证据、保留关键数据、短答和自查后再反馈；不提前告知具体得分点，不加时、不因5天计划自动晋级B。
