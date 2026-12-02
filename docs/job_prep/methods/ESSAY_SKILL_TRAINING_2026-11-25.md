@@ -44,3 +44,8 @@ Day 1已练习，[原始六次申论答复](https://github.com/xchhhh22222/publi
 ## 八、阶段A Day 4实际进度（2026-12-01）
 
 [原答](https://github.com/xchhhh22222/public-exam-knowledge/blob/main/records/sessions/2026-12-01_BFS_JUDGMENT_ESSAY_DAY4_COMMON.md)。不同新自拟农产品检测中心材料，不预先逐句讲解。独立拆出已开展工作、实际成效、尚未解决问题三槽；首次提取两项工作、两项成效（含48→24小时）、一残余问题均正确，却额外把过去仅工作日受理归为现存问题，把未来拟设收样点归为已开展工作。教师指出两类各多一项、提示过去/未来的时间状态，未直接点名具体答案；学生修订删除两项，75字符符合100限制，但漏48→24小时数字、重复措辞。经明确补数字、去重复、三个标题提示后修订85字符（含标点空格，去空白82、纯汉字76），字数达标、事实完整，无两项错归，仍重复语病/错字且未显式三标题。A_DAY4_PRACTICED / TASK_SLOTS_CORRECT / TEMPORAL_SCOPE_ERROR / GUIDED_CORRECTION / QUANTITATIVE_DETAIL_RESTORED_AFTER_PROMPT / LENGTH_PASS / STRUCTURE_AND_WORDING_PARTIAL / INDEPENDENT_FULL_PASS_NOT_MET。连续不同材料独立达标0，仍A。12/02 Day 5不同短材料，先独立拆槽、依据题干时间限定筛选证据、保留关键数据、短答和自查后再反馈；不提前告知具体得分点，不加时、不因5天计划自动晋级B。
+
+
+## 九、阶段A Day 5实际进度（2026-12-02）
+
+[原答](https://github.com/xchhhh22222/public-exam-knowledge/blob/main/records/sessions/2026-12-02_BFS_VERBAL_ESSAY_DAY5.md)。农村供水短材料，未预先逐句讲解或给具体要点。学生首次合并独立拆题和证据提取：已采取措施/实际成效/尚未解决问题三个槽、各两项共六项事实齐全正确，排除过去问题、未来计划，保留32公里及故障次数下降45%。记录独立审题与完整提取的阶段性成功证据。教师肯定后要求独立组织100字内短答并自查，未给具体改法。成稿90字符（含标点、数字字母，80汉字）达标，却将“下降了45%”改为“下降到45%”，数据关系含义改变；将“故障处理时间较长”改成“故障长时间未处理”，事实程度扩大，管网完成状态、范围限定表达亦欠准确。参考答案由教师给出，未再次提交学生修订。A_DAY5_PRACTICED / INDEPENDENT_TASK_SLOTS_AND_EVIDENCE_COMPLETE / TEMPORAL_SCOPE_CORRECT / LENGTH_PASS / FINAL_DRAFT_SOURCE_FIDELITY_ERROR / INDEPENDENT_FULL_PASS_NOT_MET。独立提取达标不等于完整任务独立达标，连续不同材料完整独立达标0，仍A。12/03 A Day 6换不同短材料，重点在保真压缩、成稿后逐项核对原文：保留关键数字及其比较方向、基准、范围、程度、主体、完成状态，不为改写而改写；学生先独立完成、自查再反馈，保持原时段，不按天数自动晋级B。
