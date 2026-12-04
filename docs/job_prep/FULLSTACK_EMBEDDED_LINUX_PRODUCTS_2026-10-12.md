@@ -97,3 +97,9 @@
 - 官方2026-11-20发布 v1.3.6，11/27核验为最新正式版：https://github.com/frangoteam/FUXA/releases/tag/v1.3.6 。上游运行时更新Node.js 22，修复Modbus错误反馈、连接重试及部分权限问题。新增SNMP/S7功能不是本项目新需求；不改变三页Web及本人Linux C++后端优先级。
 - 11/26官方安全公告：https://github.com/frangoteam/FUXA/security 。Node-RED权限、DAQ凭据与资源耗尽三项公告标记<=1.3.4受影响、>=1.3.5修复；限流公告标记1.3.3受影响、>=1.3.4修复。新公告不是v1.3.6已知未修复漏洞的证据，也不是零风险保证。沿用既有C10权限/资源边界、隔离网络与版本固定策略；实际选型时复核最新公告及依赖，不做攻击测试或实际部署。
 - MIT仍有效：https://github.com/frangoteam/FUXA/blob/master/LICENSE 。保留frangoteam版权与许可；Pro功能、第三方素材单独审核。仅候选研究更新，不安装、不克隆、不改源码/里程碑/PASS。详见[本周雷达](EMBEDDED_AUTUMN_PROJECT_BENCHMARK_2026-10-12.md)。
+
+
+## 2026-12-04 FUXA 候选安全与许可复核（非开工）
+- 最新正式版仍为2026-11-20 v1.3.6：https://github.com/frangoteam/FUXA/releases 。2026-12-01披露CVE-2026-139979（配方授权）、CVE-2026-140043（资源释放/拒绝服务），12-02披露CVE-2026-142032（配置数据泄露）；公开CVE记录描述1.3.5及以前受影响、1.3.6修复/缓解。来源：https://vuldb.com/zh/cve/CVE-2026-139979 、https://www.tenable.com/cve/CVE-2026-140043 、https://www.tenable.com/cve/CVE-2026-142032 。NVD本轮未返回可读正文；未做独立运行验证。新披露不是最新版新增未修复漏洞的证据。
+- 官方安全政策 https://github.com/frangoteam/FUXA/security 仅最新稳定版接收安全更新；实际开工选型时重新核验。MIT许可仍为 https://github.com/frangoteam/FUXA/blob/master/LICENSE ，保留frangoteam版权及许可，商业Pro、第三方素材另核。
+- 维持V4.4-RC2三页Web、本人Linux C++后端与既有C10权限/资源边界、隔离验收，不扩充配方等功能，不新增组件。本次仅研究记录，无下载、安装、源码/里程碑或PASS更新；其他领域开工授权不由本雷达推导。详见[周雷达](EMBEDDED_AUTUMN_PROJECT_BENCHMARK_2026-10-12.md)。
