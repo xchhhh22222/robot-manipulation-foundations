@@ -1,6 +1,28 @@
-# 学习状态当前索引｜2026-12-02 V2.3 BFS模式（申论专项A Day 5）
+# 学习状态当前索引｜2026-12-08 V2.3 BFS模式（跨表综合读图、申论专项A Day 6）
 
 以前全部学习/技术/职业事实和原判定逐字保存在[变更前状态全文](archive/2026-10-26-before-v2.1/LEARNING_STATE.md)。本页只维护当前公考接续状态；非公考事实没有清零或改判。
+
+
+## 2026-12-08最新课堂｜跨表综合读图、申论专项A Day 6
+
+[课堂原始记录](https://github.com/xchhhh22222/public-exam-knowledge/blob/main/records/sessions/2026-12-08_BFS_CROSS_TABLE_ESSAY_DAY6.md)、[当日日报](daily/2026-12-08_XINGCE.md)、[下一课交接](HANDOFF_2026-12-08_NEXT_CHAT.md)。自拟题，NOT_MEASURED。
+
+- 行测跨表文字/表格综合题首答A正确；全市总量35→41，增长约17.1%。用户未提交计算过程；B/C/D的站均或下降率排除由教师讲解。记`ANSWER_CORRECT / METHOD_UNVERIFIED`，只算当前题选项正确，不认定方法掌握或整讲PASS。
+- 申论A Day 6公交场站充电改造材料：独立拆题为推进情况＋当前不足，方向基本正确；首答证据只提取部分设备更换、车位土建和排队现象，首稿未覆盖完整任务，自查为“无”。多轮提示后补充两场站预约系统、设备更换准确数量关系、西场站1个车位因配电扩容未完成暂未通电，以及抽查4个工作日中3天排队、最长22分钟。最终仍只提交证据清单，未提交完整成稿及自查；教师参考稿不计用户成稿。
+- 评分口径修正：题目要求“推进情况及当前存在的不足”，等待时间18→12分钟属于可选的实际成效补充，未写不应机械判为必漏；东场站夜间利用率31%无参照标准，不直接定性为问题；北场站12月底计划截至11月底未开工，不得判为延期。保留用户对此的合理质疑。
+- 申论记`A_DAY6_PRACTICED / TASK_DECOMPOSITION_BASICALLY_CORRECT / FIRST_EVIDENCE_PARTIAL / GUIDED_EVIDENCE_REVISION / NO_COMPLETE_FINAL_DRAFT / SELF_CHECK_NOT_SUBMITTED / INDEPENDENT_FULL_PASS_NOT_MET`。连续不同材料完整独立达标仍0，保持A阶段。
+- 本日1道行测自拟题、1项申论主任务（多轮提示后修订），无正式T+7 PASS、无整讲PASS。
+
+
+## 2026-12-08最新课堂｜跨表综合读图、申论专项A Day 6
+
+[课堂原始记录](https://github.com/xchhhh22222/public-exam-knowledge/blob/main/records/sessions/2026-12-08_BFS_CROSS_TABLE_ESSAY_DAY6.md)、[当日日报](daily/2026-12-08_XINGCE.md)、[下一课交接](HANDOFF_2026-12-08_NEXT_CHAT.md)。自拟题，NOT_MEASURED。
+
+- 行测跨表文字/表格综合题首答A正确；全市总量35→41，增长约17.1%。用户未提交计算过程；B/C/D的站均或下降率排除由教师讲解。记`ANSWER_CORRECT / METHOD_UNVERIFIED`，只算当前题选项正确，不认定方法掌握或整讲PASS。
+- 申论A Day 6公交场站充电改造材料：独立拆题为推进情况＋当前不足，方向基本正确；首答证据只提取部分设备更换、车位土建和排队现象，首稿未覆盖完整任务，自查为“无”。多轮提示后补充两场站预约系统、设备更换准确数量关系、西场站1个车位因配电扩容未完成暂未通电，以及抽查4个工作日中3天排队、最长22分钟。最终仍只提交证据清单，未提交完整成稿及自查；教师参考稿不计用户成稿。
+- 评分口径修正：题目要求“推进情况及当前存在的不足”，等待时间18→12分钟属于可选的实际成效补充，未写不应机械判为必漏；东场站夜间利用率31%无参照标准，不直接定性为问题；北场站12月底计划截至11月底未开工，不得判为延期。保留用户对此的合理质疑。
+- 申论记`A_DAY6_PRACTICED / TASK_DECOMPOSITION_BASICALLY_CORRECT / FIRST_EVIDENCE_PARTIAL / GUIDED_EVIDENCE_REVISION / NO_COMPLETE_FINAL_DRAFT / SELF_CHECK_NOT_SUBMITTED / INDEPENDENT_FULL_PASS_NOT_MET`。连续不同材料完整独立达标仍0，保持A阶段。
+- 本日1道行测自拟题、1项申论主任务（多轮提示后修订），无正式T+7 PASS、无整讲PASS。
 
 ## 当前公考计划
 
