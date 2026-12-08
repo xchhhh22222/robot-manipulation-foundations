@@ -49,3 +49,12 @@ Day 1已练习，[原始六次申论答复](https://github.com/xchhhh22222/publi
 ## 九、阶段A Day 5实际进度（2026-12-02）
 
 [原答](https://github.com/xchhhh22222/public-exam-knowledge/blob/main/records/sessions/2026-12-02_BFS_VERBAL_ESSAY_DAY5.md)。农村供水短材料，未预先逐句讲解或给具体要点。学生首次合并独立拆题和证据提取：已采取措施/实际成效/尚未解决问题三个槽、各两项共六项事实齐全正确，排除过去问题、未来计划，保留32公里及故障次数下降45%。记录独立审题与完整提取的阶段性成功证据。教师肯定后要求独立组织100字内短答并自查，未给具体改法。成稿90字符（含标点、数字字母，80汉字）达标，却将“下降了45%”改为“下降到45%”，数据关系含义改变；将“故障处理时间较长”改成“故障长时间未处理”，事实程度扩大，管网完成状态、范围限定表达亦欠准确。参考答案由教师给出，未再次提交学生修订。A_DAY5_PRACTICED / INDEPENDENT_TASK_SLOTS_AND_EVIDENCE_COMPLETE / TEMPORAL_SCOPE_CORRECT / LENGTH_PASS / FINAL_DRAFT_SOURCE_FIDELITY_ERROR / INDEPENDENT_FULL_PASS_NOT_MET。独立提取达标不等于完整任务独立达标，连续不同材料完整独立达标0，仍A。12/03 A Day 6换不同短材料，重点在保真压缩、成稿后逐项核对原文：保留关键数字及其比较方向、基准、范围、程度、主体、完成状态，不为改写而改写；学生先独立完成、自查再反馈，保持原时段，不按天数自动晋级B。
+
+
+## 十、阶段A Day 6实际进度（2026-12-08）
+
+[原始记录](https://github.com/xchhhh22222/public-exam-knowledge/blob/main/records/sessions/2026-12-08_BFS_CROSS_TABLE_ESSAY_DAY6.md)。公交场站充电设施改造新材料。首答独立拆题为推进情况/当前不足，方向基本正确；首次证据只提东场站设备更换、西场站车位土建及排队现象，未完整提取预约系统、配电扩容原因及排队量化证据。首稿存在主体/完成状态表达不够准确、句子重复等问题，自查为“无”。提示后多轮修订补充设备准确数量关系、预约系统、西场站1个车位因配电扩容未完成暂未通电、抽查4个工作日中3天晚高峰排队且最长22分钟；但最后仍是证据清单而非完整成稿，未提交自查。教师参考成稿不计为学生成稿。
+
+用户指出“实际成效18分钟降至12分钟”并非本题必须写入的要点。经核题干“推进情况及当前存在的不足”，该数据可作为推进效果补充，但不应因未写而机械判不完整；东场站夜间利用率31%缺少比较基准，不能直接判为低利用率；北场站12月底计划施工、11月底尚未开工不能判延期。保留用户对评分口径的质疑并修正教师此前评价。
+
+记录：`A_DAY6_PRACTICED / TASK_DECOMPOSITION_BASICALLY_CORRECT / FIRST_EVIDENCE_PARTIAL / GUIDED_EVIDENCE_REVISION / NO_COMPLETE_FINAL_DRAFT / SELF_CHECK_NOT_SUBMITTED / INDEPENDENT_FULL_PASS_NOT_MET`。连续不同材料完整独立达标0，仍A阶段。下一次换新材料继续A阶段独立拆题、证据提取、成稿和自查；不复用本题答案，不因Day 6天数自动晋级B。
