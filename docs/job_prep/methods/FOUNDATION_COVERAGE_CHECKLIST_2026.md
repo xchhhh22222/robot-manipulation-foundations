@@ -1,6 +1,16 @@
 # 29讲基础覆盖与证据表｜V2.3 BFS
 
-更新2026-12-02（复杂排序及双/三空、篇章衔接、意图主旨迁移，申论A Day 5，仍处V2.3 BFS）。唯一计划：[主计划](../CIVIL_SERVICE_MASTER_PLAN.md)；每日主题见[课表](../CIVIL_SERVICE_TIMETABLE_2026-10_TO_2027-01.md)。这29讲来自已有四册教材的目录，不等于所有考试知识的穷尽列表。原10/12版完整快照保存在../archive/2026-10-26-before-v2.1/FOUNDATION_COVERAGE_CHECKLIST_2026.md。
+更新2026-12-08（跨表综合读图首答；申论A Day 6提示后证据修订，仍处V2.3 BFS）。唯一计划：[主计划](../CIVIL_SERVICE_MASTER_PLAN.md)；每日主题见[课表](../CIVIL_SERVICE_TIMETABLE_2026-10_TO_2027-01.md)。这29讲来自已有四册教材的目录，不等于所有考试知识的穷尽列表。原10/12版完整快照保存在../archive/2026-10-26-before-v2.1/FOUNDATION_COVERAGE_CHECKLIST_2026.md。
+
+
+## 12/08真实课堂增量｜跨表综合读图、申论A Day 6
+
+[原始课堂记录](https://github.com/xchhhh22222/public-exam-knowledge/blob/main/records/sessions/2026-12-08_BFS_CROSS_TABLE_ESSAY_DAY6.md)。
+
+- 资料/跨表文字表格综合：全市业务量35→41万件，增长约17.1%，用户首答A正确，但没有独立计算过程；站均量与下降率的计算由教师讲评。记`ANSWER_CORRECT / METHOD_UNVERIFIED`，为跨表综合迁移的当前题证据，不判方法PASS或整讲完成。
+- 申论A Day 6：新材料公交场站充电设施改造。首答拆题方向正确，证据提取部分完整，成稿与自查未完成；提示后补齐设备数量关系、预约系统、未通电原因、排队量化证据，但最终仍未提交完整成稿。记`GUIDED_EVIDENCE_REVISION / NO_COMPLETE_FINAL_DRAFT / INDEPENDENT_FULL_PASS_NOT_MET`，A阶段继续，连续不同材料完整独立达标0。
+- 评分口径修正：实际成效18分钟降至12分钟是可选补充，不是题目“推进情况及当前不足”下机械必答；31%利用率无基准不可直接判低；北场站计划12月底开工、11月底尚未开工不构成延期。
+- 今日新增是跨表综合题的真实首答尝试；具体计算方法仍待独立验证。未新增正式T+7或整讲PASS。
 
 ## V2.3阶段优先规则（2026-11-16用户明确要求）
 
