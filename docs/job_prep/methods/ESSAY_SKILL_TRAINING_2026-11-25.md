@@ -58,3 +58,11 @@ Day 1已练习，[原始六次申论答复](https://github.com/xchhhh22222/publi
 用户指出“实际成效18分钟降至12分钟”并非本题必须写入的要点。经核题干“推进情况及当前存在的不足”，该数据可作为推进效果补充，但不应因未写而机械判不完整；东场站夜间利用率31%缺少比较基准，不能直接判为低利用率；北场站12月底计划施工、11月底尚未开工不能判延期。保留用户对评分口径的质疑并修正教师此前评价。
 
 记录：`A_DAY6_PRACTICED / TASK_DECOMPOSITION_BASICALLY_CORRECT / FIRST_EVIDENCE_PARTIAL / GUIDED_EVIDENCE_REVISION / NO_COMPLETE_FINAL_DRAFT / SELF_CHECK_NOT_SUBMITTED / INDEPENDENT_FULL_PASS_NOT_MET`。连续不同材料完整独立达标0，仍A阶段。下一次换新材料继续A阶段独立拆题、证据提取、成稿和自查；不复用本题答案，不因Day 6天数自动晋级B。
+
+## 十一、阶段A Day 7实际进度（2026-12-09）
+
+[逐字原答与修订](https://github.com/xchhhh22222/public-exam-knowledge/blob/main/records/sessions/2026-12-09_BFS_VERBAL_ESSAY_DAY7.md)。社区图书共享，不同自拟短材料，未预教具体要点。任务为250字以内的工作小结，概括主要做法与已取得成效。独立拆题正确；每周配送两次及跨点还书在提取时出现但未写入首稿，按记录每月调整书目未独立提取。首稿包含三项成效核心数字，未将计划增设借还柜写成实绩，但740册次缺“试点前三个月”，约四分之一缺“第三个月”。
+
+教师只要求自查，未指出内容时，学生回复“没有什么自查”。教师随后给出具体漏项和两个时间范围，学生交回250字以内完整修订，补齐做法及数据限定，未改变方向、单位与范围。记`A_DAY7_PRACTICED / TASK_SLOTS_CORRECT / FIRST_DRAFT_ACTION_OMISSION / FIRST_DRAFT_TEMPORAL_SCOPE_MISSING / SELF_CHECK_NONE / GUIDED_FINAL_DRAFT_PASS / INDEPENDENT_FULL_PASS_NOT_MET`。
+
+连续不同新材料完整独立达标0，继续A阶段。下一次换新材料，首答先独立提取、成稿和自查，再反馈。区别证据已找到却未进稿，与证据本身未定位；数字核对覆盖时间、范围、方向和单位。
