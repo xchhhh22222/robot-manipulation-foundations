@@ -103,3 +103,10 @@
 - 最新正式版仍为2026-11-20 v1.3.6：https://github.com/frangoteam/FUXA/releases 。2026-12-01披露CVE-2026-139979（配方授权）、CVE-2026-140043（资源释放/拒绝服务），12-02披露CVE-2026-142032（配置数据泄露）；公开CVE记录描述1.3.5及以前受影响、1.3.6修复/缓解。来源：https://vuldb.com/zh/cve/CVE-2026-139979 、https://www.tenable.com/cve/CVE-2026-140043 、https://www.tenable.com/cve/CVE-2026-142032 。NVD本轮未返回可读正文；未做独立运行验证。新披露不是最新版新增未修复漏洞的证据。
 - 官方安全政策 https://github.com/frangoteam/FUXA/security 仅最新稳定版接收安全更新；实际开工选型时重新核验。MIT许可仍为 https://github.com/frangoteam/FUXA/blob/master/LICENSE ，保留frangoteam版权及许可，商业Pro、第三方素材另核。
 - 维持V4.4-RC2三页Web、本人Linux C++后端与既有C10权限/资源边界、隔离验收，不扩充配方等功能，不新增组件。本次仅研究记录，无下载、安装、源码/里程碑或PASS更新；其他领域开工授权不由本雷达推导。详见[周雷达](EMBEDDED_AUTUMN_PROJECT_BENCHMARK_2026-10-12.md)。
+
+
+## 2026-12-11 FUXA候选复核（仅公开资料；非开工）
+- 官方Releases页截至2026-12-11仍将 **v1.3.6（2026-11-20）**标为Latest；本轮未检出比它更新的正式发行。v1.3.6升级Node.js 22，并记录了运行时依赖加固、配方/设备属性/Node-RED WebSocket授权与数据保护改进、DAQ查询边界和MQTT payload限制：https://github.com/frangoteam/FUXA/releases 。
+- 官方SECURITY.md说明FUXA面向由管理员管理的可信环境，且只有最新稳定版接收安全更新；secureEnabled=false属于明确不安全配置，不应作为公网部署模式：https://github.com/frangoteam/FUXA/blob/master/SECURITY.md 。本轮检索未发现可确认在v1.3.6之后新发布且明确影响该版本的官方安全公告；这不是“零漏洞”保证，也没有实际部署/渗透测试。
+- 仓库LICENSE仍为MIT，版权行是Copyright (c) 2019-2025 frangoteam；分发复制/实质部分时须附版权和许可文本。官方README说明Pro含白标等额外功能，不能把Pro专有能力当作MIT版授权内容；前端依赖另有第三方许可证清单，使用时仍需逐项审查：https://github.com/frangoteam/FUXA/blob/master/LICENSE 、https://github.com/frangoteam/FUXA/blob/master/client/dist/3rdpartylicenses.txt 、https://github.com/frangoteam/FUXA 。
+- **决定：** 保留FUXA为候选Web前端，不升级/下载/运行；维持既定三页P0及独立Linux C++设备后端，继续C10既有安全边界与隔离验收。未改变项目开工授权、架构或学习PASS。
