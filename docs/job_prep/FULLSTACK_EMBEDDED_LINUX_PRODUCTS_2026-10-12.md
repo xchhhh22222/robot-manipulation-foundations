@@ -110,3 +110,12 @@
 - 官方SECURITY.md说明FUXA面向由管理员管理的可信环境，且只有最新稳定版接收安全更新；secureEnabled=false属于明确不安全配置，不应作为公网部署模式：https://github.com/frangoteam/FUXA/blob/master/SECURITY.md 。本轮检索未发现可确认在v1.3.6之后新发布且明确影响该版本的官方安全公告；这不是“零漏洞”保证，也没有实际部署/渗透测试。
 - 仓库LICENSE仍为MIT，版权行是Copyright (c) 2019-2025 frangoteam；分发复制/实质部分时须附版权和许可文本。官方README说明Pro含白标等额外功能，不能把Pro专有能力当作MIT版授权内容；前端依赖另有第三方许可证清单，使用时仍需逐项审查：https://github.com/frangoteam/FUXA/blob/master/LICENSE 、https://github.com/frangoteam/FUXA/blob/master/client/dist/3rdpartylicenses.txt 、https://github.com/frangoteam/FUXA 。
 - **决定：** 保留FUXA为候选Web前端，不升级/下载/运行；维持既定三页P0及独立Linux C++设备后端，继续C10既有安全边界与隔离验收。未改变项目开工授权、架构或学习PASS。
+
+
+## 2026-12-18 FUXA候选版本、安全与许可复核（仅公开资料；非部署）
+
+- GitHub API的Latest Release核验仍为 **v1.3.6**，发布日期2026-11-20；本轮未发现更晚正式发行。该版本发行说明包括Node.js 22运行时升级、调度持久化/权限修复、前端脚本访问控制、Modbus结构化读错误、MQTT监听器断开清理及Web API重试超时等修复。来源：https://github.com/frangoteam/FUXA/releases/tag/v1.3.6 。
+- 官方SECURITY.md明确FUXA面向管理员管理的可信环境；secureEnabled=false及关闭认证/授权属于不安全配置；仅最新稳定版获得安全更新。候选使用仍应固定最新稳定版、隔离网络、启用认证授权，不能公网裸露。来源：https://github.com/frangoteam/FUXA/blob/master/SECURITY.md 。
+- 公开安全记录CVE-2026-43945/GHSA-p69w-mmfv-xrfj：第三方Tenable记录称受影响范围为1.2.11至1.3.1、修复版本1.3.1及以后；其时间和版本范围存在表述不寻常之处，不能据此推断v1.3.6受影响，也不能当作最新版零风险证明。应以官方advisory、对应补丁和未来隔离实测为准。来源：https://www.tenable.com/plugins/container-security/498203 、https://github.com/frangoteam/FUXA/security 。
+- 仓库LICENSE当前仍为MIT，版权行Copyright (c) 2019-2025 frangoteam；复制/分发全部或实质部分须附版权和许可文本。Pro专有功能、商标、第三方依赖/素材许可仍需分别核查。来源：https://github.com/frangoteam/FUXA/blob/master/LICENSE 。
+- **决定：** FUXA继续作为候选工业Web前端，不下载、不安装、不运行、不fork；维持三页P0和本人独立Linux C++设备后端，不增加SNMP/S7等非必要协议模块。本次只是候选版本/安全/许可记录，不是项目开工或测试PASS。
