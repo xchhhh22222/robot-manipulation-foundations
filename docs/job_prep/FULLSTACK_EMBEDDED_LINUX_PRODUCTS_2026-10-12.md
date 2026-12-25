@@ -119,3 +119,11 @@
 - 公开安全记录CVE-2026-43945/GHSA-p69w-mmfv-xrfj：第三方Tenable记录称受影响范围为1.2.11至1.3.1、修复版本1.3.1及以后；其时间和版本范围存在表述不寻常之处，不能据此推断v1.3.6受影响，也不能当作最新版零风险证明。应以官方advisory、对应补丁和未来隔离实测为准。来源：https://www.tenable.com/plugins/container-security/498203 、https://github.com/frangoteam/FUXA/security 。
 - 仓库LICENSE当前仍为MIT，版权行Copyright (c) 2019-2025 frangoteam；复制/分发全部或实质部分须附版权和许可文本。Pro专有功能、商标、第三方依赖/素材许可仍需分别核查。来源：https://github.com/frangoteam/FUXA/blob/master/LICENSE 。
 - **决定：** FUXA继续作为候选工业Web前端，不下载、不安装、不运行、不fork；维持三页P0和本人独立Linux C++设备后端，不增加SNMP/S7等非必要协议模块。本次只是候选版本/安全/许可记录，不是项目开工或测试PASS。
+
+
+## 2026-12-25 FUXA候选基线、安全与许可复核（仅公开资料；非部署）
+
+- GitHub Releases当前可见最新正式版仍为 **v1.3.6**，发布日期2026-11-20；本轮未检出更新的正式release。发行说明包含Node.js 22运行时升级、调度持久化/权限修复、BACnet断连状态、OPC UA安全解码、DAQ查询边界、MQTT payload限制及依赖加固等内容。来源：https://github.com/frangoteam/FUXA/releases 。
+- 本轮检索到的FUXA官方GitHub安全公告仍主要对应旧版本：例如GHSA-88qh-cphv-996c（2026-02-04发布，<=1.2.9受影响、1.2.10修复）、GHSA-c869-jx4c-q5fc（2026-02-09发布，1.2.8至1.2.10受影响、1.2.11修复）；另CVE-2026-43945/GHSA-p69w-mmfv-xrfj（2026-05-19发布、5/26更新）标记1.2.11至1.3.0受影响、1.3.1修复。未发现本轮可确认影响v1.3.6且尚未修复的新官方公告；这不构成零漏洞保证，也未做动态安全测试。来源：https://github.com/frangoteam/FUXA/security 、https://github.com/frangoteam/FUXA/security/advisories/GHSA-88qh-cphv-996c 、https://github.com/frangoteam/FUXA/security/advisories/GHSA-c869-jx4c-q5fc 、https://github.com/advisories/GHSA-p69w-mmfv-xrfj 。
+- 官方SECURITY.md仍说明产品面向管理员管理的可信环境，只有最新稳定版获得安全更新；关闭secureEnabled/认证授权属于不安全配置，不应公网裸露：https://github.com/frangoteam/FUXA/blob/master/SECURITY.md 。仓库LICENSE仍为MIT，版权为Copyright (c) 2019-2025 frangoteam；复制/分发全部或实质部分须附版权和许可文本，Pro功能、商标、第三方依赖/素材另核：https://github.com/frangoteam/FUXA/blob/master/LICENSE 。npm页面也显示版本1.3.6、MIT：https://www.npmjs.com/package/%40frangoteam/fuxa 。
+- **决定：** 继续保留FUXA为候选Web前端，不下载、不安装、不运行、不fork；维持三页P0和本人独立Linux C++后端，沿用既有C10权限/资源边界及隔离验收。无版本/许可变化要求调整架构。本次仅记录公开资料，不代表部署或安全测试PASS。
